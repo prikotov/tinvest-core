@@ -1,0 +1,473 @@
+{
+  "totalAmountShares": {
+    "currency": "rub",
+    "units": "721650",
+    "nano": 0
+  },
+  "totalAmountBonds": {
+    "currency": "rub",
+    "units": "40200",
+    "nano": 0
+  },
+  "totalAmountEtf": {
+    "currency": "rub",
+    "units": "4750",
+    "nano": 0
+  },
+  "totalAmountCurrencies": {
+    "currency": "rub",
+    "units": "250000",
+    "nano": 0
+  },
+  "totalAmountFutures": {
+    "currency": "rub",
+    "units": "0",
+    "nano": 0
+  },
+  "totalAmountOptions": {
+    "currency": "rub",
+    "units": "0",
+    "nano": 0
+  },
+  "totalAmountSp": {
+    "currency": "rub",
+    "units": "0",
+    "nano": 0
+  },
+  "expectedYield": {
+    "units": "1872",
+    "nano": 0
+  },
+  "totalAmountPortfolio": {
+    "currency": "rub",
+    "units": "1016600",
+    "nano": 0
+  },
+  "accountId": "1000000001",
+  "dailyYield": {
+    "currency": "rub",
+    "units": "1110",
+    "nano": 0
+  },
+  "dailyYieldRelative": {
+    "units": "0",
+    "nano": 80000000
+  },
+  "virtualPositions": [],
+  "positions": [
+    {
+      "figi": "BBG000000001",
+      "instrumentType": "share",
+      "quantity": {
+        "units": "600",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "210",
+        "nano": 500000000
+      },
+      "expectedYield": {
+        "units": "20700",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "245",
+        "nano": 0
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "210",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "210",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "60",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "749d0e6a-0ad4-5040-b530-28b38896bd2f",
+      "instrumentUid": "f93c093b-57bb-5262-ac54-c33e8e37f94f",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "20700",
+        "nano": 0
+      },
+      "ticker": "TEST1",
+      "classCode": "TQBR",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "37",
+        "nano": 500000000
+      }
+    },
+    {
+      "figi": "BBG000000002",
+      "instrumentType": "share",
+      "quantity": {
+        "units": "75",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "6100",
+        "nano": 0
+      },
+      "expectedYield": {
+        "units": "-18750",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "5850",
+        "nano": 0
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "6100",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "6100",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "75",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "f77b1509-8a8c-58d0-8ca9-7608a70d2a4e",
+      "instrumentUid": "aa11911c-fd8f-57b5-8463-cd0870b1fe40",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "-18750",
+        "nano": 0
+      },
+      "ticker": "TEST2",
+      "classCode": "TQBR",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "74",
+        "nano": 500000000
+      }
+    },
+    {
+      "figi": "BBG000000003",
+      "instrumentType": "share",
+      "quantity": {
+        "units": "1200",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "78",
+        "nano": 400000000
+      },
+      "expectedYield": {
+        "units": "3240",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "81",
+        "nano": 100000000
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "78",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "78",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "120",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "02ba0e96-d5ea-5bfc-a06a-85024d4ec5bb",
+      "instrumentUid": "c62e8599-147e-537a-ad2b-9b69482b301b",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "3240",
+        "nano": 0
+      },
+      "ticker": "TEST3",
+      "classCode": "TQBR",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "111",
+        "nano": 500000000
+      }
+    },
+    {
+      "figi": "BBG000000004",
+      "instrumentType": "bond",
+      "quantity": {
+        "units": "40",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "980",
+        "nano": 0
+      },
+      "expectedYield": {
+        "units": "1012",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "1005",
+        "nano": 300000000
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "980",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "980",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "40",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "1e5cbbfc-c5df-5ddb-a562-2cf359e92574",
+      "instrumentUid": "02541d40-b92b-549a-abf2-a6446959da12",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "1012",
+        "nano": 0
+      },
+      "ticker": "TEST4",
+      "classCode": "TQCB",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "148",
+        "nano": 500000000
+      }
+    },
+    {
+      "figi": "BBG000000005",
+      "instrumentType": "share",
+      "quantity": {
+        "units": "300",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "145",
+        "nano": 0
+      },
+      "expectedYield": {
+        "units": "-4530",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "129",
+        "nano": 900000000
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "145",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "145",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "30",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "c0d399a3-fd19-5e2c-a5b8-bf68de5f1c24",
+      "instrumentUid": "9b50b316-628b-536b-9778-a39bf1ef00d1",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "-4530",
+        "nano": 0
+      },
+      "ticker": "TEST5",
+      "classCode": "TQBR",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "185",
+        "nano": 500000000
+      }
+    },
+    {
+      "figi": "BBG000000006",
+      "instrumentType": "etf",
+      "quantity": {
+        "units": "250",
+        "nano": 0
+      },
+      "averagePositionPrice": {
+        "currency": "rub",
+        "units": "18",
+        "nano": 600000000
+      },
+      "expectedYield": {
+        "units": "200",
+        "nano": 0
+      },
+      "currentNkd": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "currentPrice": {
+        "currency": "rub",
+        "units": "19",
+        "nano": 400000000
+      },
+      "averagePositionPricePt": {
+        "currency": "rub",
+        "units": "18",
+        "nano": 0
+      },
+      "averagePositionPriceFifo": {
+        "currency": "rub",
+        "units": "18",
+        "nano": 0
+      },
+      "quantityLots": {
+        "units": "2",
+        "nano": 0
+      },
+      "blocked": false,
+      "blockedLots": {
+        "units": "0",
+        "nano": 0
+      },
+      "positionUid": "90b13e78-243e-55f8-a66a-c9ee63c46e19",
+      "instrumentUid": "35dee5a5-a1e7-54f0-bda9-f8781ce86af1",
+      "varMargin": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "varMarginSettled": {
+        "currency": "rub",
+        "units": "0",
+        "nano": 0
+      },
+      "expectedYieldFifo": {
+        "units": "200",
+        "nano": 0
+      },
+      "ticker": "TEST6",
+      "classCode": "TQCB",
+      "dailyYield": {
+        "currency": "rub",
+        "units": "222",
+        "nano": 500000000
+      }
+    }
+  ]
+}

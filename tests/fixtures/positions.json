@@ -1,0 +1,88 @@
+{
+  "accountId": "1000000001",
+  "money": [
+    {
+      "currency": "rub",
+      "units": "250000",
+      "nano": 0
+    }
+  ],
+  "blocked": [
+    {
+      "currency": "rub",
+      "units": "1500",
+      "nano": 0
+    }
+  ],
+  "limitsLoadingInProgress": false,
+  "futures": [],
+  "options": [],
+  "securities": [
+    {
+      "figi": "BBG000000001",
+      "blocked": 0,
+      "balance": "600",
+      "positionUid": "749d0e6a-0ad4-5040-b530-28b38896bd2f",
+      "instrumentUid": "f93c093b-57bb-5262-ac54-c33e8e37f94f",
+      "ticker": "TEST1",
+      "classCode": "TQBR",
+      "exchangeBlocked": false,
+      "instrumentType": "share"
+    },
+    {
+      "figi": "BBG000000002",
+      "blocked": 0,
+      "balance": "75",
+      "positionUid": "f77b1509-8a8c-58d0-8ca9-7608a70d2a4e",
+      "instrumentUid": "aa11911c-fd8f-57b5-8463-cd0870b1fe40",
+      "ticker": "TEST2",
+      "classCode": "TQBR",
+      "exchangeBlocked": false,
+      "instrumentType": "share"
+    },
+    {
+      "figi": "BBG000000003",
+      "blocked": 0,
+      "balance": "1200",
+      "positionUid": "02ba0e96-d5ea-5bfc-a06a-85024d4ec5bb",
+      "instrumentUid": "c62e8599-147e-537a-ad2b-9b69482b301b",
+      "ticker": "TEST3",
+      "classCode": "TQBR",
+      "exchangeBlocked": false,
+      "instrumentType": "share"
+    },
+    {
+      "figi": "BBG000000004",
+      "blocked": 0,
+      "balance": "40",
+      "positionUid": "1e5cbbfc-c5df-5ddb-a562-2cf359e92574",
+      "instrumentUid": "02541d40-b92b-549a-abf2-a6446959da12",
+      "ticker": "TEST4",
+      "classCode": "TQCB",
+      "exchangeBlocked": false,
+      "instrumentType": "bond"
+    },
+    {
+      "figi": "BBG000000005",
+      "blocked": 0,
+      "balance": "300",
+      "positionUid": "c0d399a3-fd19-5e2c-a5b8-bf68de5f1c24",
+      "instrumentUid": "9b50b316-628b-536b-9778-a39bf1ef00d1",
+      "ticker": "TEST5",
+      "classCode": "TQBR",
+      "exchangeBlocked": false,
+      "instrumentType": "share"
+    },
+    {
+      "figi": "BBG000000006",
+      "blocked": 0,
+      "balance": "250",
+      "positionUid": "90b13e78-243e-55f8-a66a-c9ee63c46e19",
+      "instrumentUid": "35dee5a5-a1e7-54f0-bda9-f8781ce86af1",
+      "ticker": "TEST6",
+      "classCode": "TQCB",
+      "exchangeBlocked": false,
+      "instrumentType": "etf"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+    "exchanges": [
+        {
+            "exchange": "MOEX",
+            "days": [
+                {
+                    "date": "2026-12-04T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-04T06:10:00Z",
+                    "endTime": "2026-12-04T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-04T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-04T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-04T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-04T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-04T06:00:00Z",
+                                "endTs": "2026-12-04T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-04T06:00:00Z",
+                                "endTs": "2026-12-04T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-04T06:10:00Z",
+                                "endTs": "2026-12-04T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-04T06:10:00Z",
+                                "endTs": "2026-12-04T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-04T15:55:00Z",
+                                "endTs": "2026-12-04T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-04T15:55:00Z",
+                                "endTs": "2026-12-04T15:59:30Z"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-05T00:00:00Z",
+                    "isTradingDay": false,
+                    "intervals": []
+                },
+                {
+                    "date": "2026-12-06T00:00:00Z",
+                    "isTradingDay": false,
+                    "intervals": []
+                },
+                {
+                    "date": "2026-12-07T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-07T06:10:00Z",
+                    "endTime": "2026-12-07T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-07T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-07T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-07T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-07T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-07T06:00:00Z",
+                                "endTs": "2026-12-07T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-07T06:00:00Z",
+                                "endTs": "2026-12-07T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-07T06:10:00Z",
+                                "endTs": "2026-12-07T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-07T06:10:00Z",
+                                "endTs": "2026-12-07T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-07T15:55:00Z",
+                                "endTs": "2026-12-07T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-07T15:55:00Z",
+                                "endTs": "2026-12-07T15:59:30Z"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-08T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-08T06:10:00Z",
+                    "endTime": "2026-12-08T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-08T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-08T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-08T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-08T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-08T06:00:00Z",
+                                "endTs": "2026-12-08T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-08T06:00:00Z",
+                                "endTs": "2026-12-08T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-08T06:10:00Z",
+                                "endTs": "2026-12-08T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-08T06:10:00Z",
+                                "endTs": "2026-12-08T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-08T15:55:00Z",
+                                "endTs": "2026-12-08T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-08T15:55:00Z",
+                                "endTs": "2026-12-08T15:59:30Z"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-09T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-09T06:10:00Z",
+                    "endTime": "2026-12-09T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-09T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-09T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-09T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-09T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-09T06:00:00Z",
+                                "endTs": "2026-12-09T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-09T06:00:00Z",
+                                "endTs": "2026-12-09T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-09T06:10:00Z",
+                                "endTs": "2026-12-09T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-09T06:10:00Z",
+                                "endTs": "2026-12-09T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-09T15:55:00Z",
+                                "endTs": "2026-12-09T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-09T15:55:00Z",
+                                "endTs": "2026-12-09T15:59:30Z"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-10T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-10T06:10:00Z",
+                    "endTime": "2026-12-10T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-10T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-10T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-10T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-10T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-10T06:00:00Z",
+                                "endTs": "2026-12-10T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-10T06:00:00Z",
+                                "endTs": "2026-12-10T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-10T06:10:00Z",
+                                "endTs": "2026-12-10T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-10T06:10:00Z",
+                                "endTs": "2026-12-10T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-10T15:55:00Z",
+                                "endTs": "2026-12-10T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-10T15:55:00Z",
+                                "endTs": "2026-12-10T15:59:30Z"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-11T00:00:00Z",
+                    "isTradingDay": true,
+                    "startTime": "2026-12-11T06:10:00Z",
+                    "endTime": "2026-12-11T15:54:59Z",
+                    "openingAuctionStartTime": "2026-12-11T06:00:00Z",
+                    "closingAuctionEndTime": "2026-12-11T15:59:30Z",
+                    "closingAuctionStartTime": "2026-12-11T15:55:00Z",
+                    "openingAuctionEndTime": "2026-12-11T06:09:59Z",
+                    "intervals": [
+                        {
+                            "type": "opening_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-11T06:00:00Z",
+                                "endTs": "2026-12-11T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "opening_auction",
+                            "interval": {
+                                "startTs": "2026-12-11T06:00:00Z",
+                                "endTs": "2026-12-11T06:09:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session_main",
+                            "interval": {
+                                "startTs": "2026-12-11T06:10:00Z",
+                                "endTs": "2026-12-11T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "regular_trading_session",
+                            "interval": {
+                                "startTs": "2026-12-11T06:10:00Z",
+                                "endTs": "2026-12-11T15:54:59Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction_main",
+                            "interval": {
+                                "startTs": "2026-12-11T15:55:00Z",
+                                "endTs": "2026-12-11T15:59:30Z"
+                            }
+                        },
+                        {
+                            "type": "closing_auction",
+                            "interval": {
+                                "startTs": "2026-12-11T15:55:00Z",
+                                "endTs": "2026-12-11T15:59:30Z"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

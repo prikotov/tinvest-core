@@ -1,0 +1,27 @@
+{
+    "dividends": [
+        {
+            "dividendNet": {
+                "currency": "rub",
+                "units": "37",
+                "nano": 640000000
+            },
+            "paymentDate": "2026-08-04T00:00:00Z",
+            "declaredDate": "2026-07-18T00:00:00Z",
+            "lastBuyDate": "2026-07-17T00:00:00Z",
+            "dividendType": "",
+            "recordDate": "2026-07-20T00:00:00Z",
+            "regularity": "Annual",
+            "closePrice": {
+                "currency": "rub",
+                "units": "277",
+                "nano": 230000000
+            },
+            "yieldValue": {
+                "units": "13",
+                "nano": 490000000
+            },
+            "createdAt": "2026-08-03T23:41:32.515407Z"
+        }
+    ]
+}

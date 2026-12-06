@@ -1,0 +1,23 @@
+{
+    "lastPrices": [
+        {
+            "figi": "BBG004730N88",
+            "price": {
+                "units": "284",
+                "nano": 770000000
+            },
+            "time": "2026-12-03T20:49:57.221842Z",
+            "ticker": "SBER",
+            "classCode": "TQBR",
+            "instrumentUid": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "lastPriceType": "LAST_PRICE_EXCHANGE"
+        },
+        {
+            "figi": "",
+            "ticker": "",
+            "classCode": "",
+            "instrumentUid": "a13e8c1b-00b6-4e92-bb5e-8e0d94c0e0e7",
+            "lastPriceType": "LAST_PRICE_UNSPECIFIED"
+        }
+    ]
+}

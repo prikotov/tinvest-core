@@ -1,0 +1,26 @@
+{
+    "name": "prikotov/tinvest-core",
+    "description": "Навык агента: T-Invest API (read-only) через библиотеку prikotov/t-invest-core — JSON с источником и временем выборки",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "prikotov/t-invest-core": "dev-main"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/prikotov/t-invest-core"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": false,
+        "sort-packages": true,
+        "platform-check": true
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}

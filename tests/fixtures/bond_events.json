@@ -1,0 +1,448 @@
+{
+    "events": [
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 10,
+            "eventDate": "2026-06-03T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "842558075",
+                "nano": 0
+            },
+            "fixDate": "2026-06-02T00:00:00Z",
+            "payDate": "2026-06-03T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "29826555855",
+                "nano": 0
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2025-12-03T00:00:00Z",
+            "couponEndDate": "2026-06-03T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 11,
+            "eventDate": "2026-12-02T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2026-12-01T00:00:00Z",
+            "payDate": "2026-12-02T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2026-06-03T00:00:00Z",
+            "couponEndDate": "2026-12-02T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 12,
+            "eventDate": "2027-06-02T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2027-06-01T00:00:00Z",
+            "payDate": "2027-06-02T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2026-12-02T00:00:00Z",
+            "couponEndDate": "2027-06-02T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 13,
+            "eventDate": "2027-12-01T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2027-11-30T00:00:00Z",
+            "payDate": "2027-12-01T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2027-06-02T00:00:00Z",
+            "couponEndDate": "2027-12-01T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 14,
+            "eventDate": "2028-05-31T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2028-05-30T00:00:00Z",
+            "payDate": "2028-05-31T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2027-12-01T00:00:00Z",
+            "couponEndDate": "2028-05-31T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 15,
+            "eventDate": "2028-11-29T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2028-11-28T00:00:00Z",
+            "payDate": "2028-11-29T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2028-05-31T00:00:00Z",
+            "couponEndDate": "2028-11-29T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 16,
+            "eventDate": "2029-05-30T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2029-05-29T00:00:00Z",
+            "payDate": "2029-05-30T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2028-11-29T00:00:00Z",
+            "couponEndDate": "2029-05-30T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 17,
+            "eventDate": "2029-11-28T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2029-11-27T00:00:00Z",
+            "payDate": "2029-11-28T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2029-05-30T00:00:00Z",
+            "couponEndDate": "2029-11-28T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 18,
+            "eventDate": "2030-05-29T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2030-05-28T00:00:00Z",
+            "payDate": "2030-05-29T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2029-11-28T00:00:00Z",
+            "couponEndDate": "2030-05-29T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 19,
+            "eventDate": "2030-11-27T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2030-11-26T00:00:00Z",
+            "payDate": "2030-11-27T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2030-05-29T00:00:00Z",
+            "couponEndDate": "2030-11-27T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 20,
+            "eventDate": "2031-05-28T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2031-05-27T00:00:00Z",
+            "payDate": "2031-05-28T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2030-11-27T00:00:00Z",
+            "couponEndDate": "2031-05-28T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        },
+        {
+            "instrumentId": "483b954a-cab2-4f92-92f2-033cb0b8cc46",
+            "eventNumber": 21,
+            "eventDate": "2031-11-26T00:00:00Z",
+            "eventType": "EVENT_TYPE_CPN",
+            "eventTotalVol": {
+                "units": "886588608",
+                "nano": 0
+            },
+            "fixDate": "2031-11-25T00:00:00Z",
+            "payDate": "2031-11-26T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "moneyFlowVal": {
+                "currency": "rub",
+                "units": "31385236723",
+                "nano": 200000000
+            },
+            "execution": "E",
+            "operationType": "Фиксированный",
+            "value": {
+                "units": "7",
+                "nano": 100000000
+            },
+            "note": "",
+            "convertToFinToolId": "",
+            "couponStartDate": "2031-05-28T00:00:00Z",
+            "couponEndDate": "2031-11-26T00:00:00Z",
+            "couponPeriod": 182,
+            "couponInterestRate": {
+                "units": "7",
+                "nano": 100000000
+            }
+        }
+    ]
+}

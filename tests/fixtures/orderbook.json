@@ -1,0 +1,171 @@
+{
+    "figi": "BBG004730N88",
+    "depth": 10,
+    "bids": [
+        {
+            "price": {
+                "units": "283",
+                "nano": 850000000
+            },
+            "quantity": "10"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 820000000
+            },
+            "quantity": "10"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 810000000
+            },
+            "quantity": "86"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 800000000
+            },
+            "quantity": "111"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 770000000
+            },
+            "quantity": "5"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 760000000
+            },
+            "quantity": "712"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 750000000
+            },
+            "quantity": "583"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 740000000
+            },
+            "quantity": "51"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 730000000
+            },
+            "quantity": "9018"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 720000000
+            },
+            "quantity": "1900"
+        }
+    ],
+    "asks": [
+        {
+            "price": {
+                "units": "283",
+                "nano": 880000000
+            },
+            "quantity": "1991"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 900000000
+            },
+            "quantity": "28"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 910000000
+            },
+            "quantity": "620"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 920000000
+            },
+            "quantity": "1895"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 930000000
+            },
+            "quantity": "1600"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 940000000
+            },
+            "quantity": "817"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 950000000
+            },
+            "quantity": "1577"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 960000000
+            },
+            "quantity": "2310"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 970000000
+            },
+            "quantity": "5415"
+        },
+        {
+            "price": {
+                "units": "283",
+                "nano": 980000000
+            },
+            "quantity": "1763"
+        }
+    ],
+    "lastPrice": {
+        "units": "283",
+        "nano": 850000000
+    },
+    "closePrice": {
+        "units": "283",
+        "nano": 750000000
+    },
+    "limitUp": {
+        "units": "291",
+        "nano": 800000000
+    },
+    "limitDown": {
+        "units": "274",
+        "nano": 820000000
+    },
+    "instrumentUid": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+    "ticker": "SBER",
+    "classCode": "TQBR",
+    "lastPriceTs": "2026-12-05T08:54:40.048817Z",
+    "closePriceTs": "2026-12-04T20:50:03.866739Z",
+    "orderbookTs": "2026-12-05T08:54:41.499903Z",
+    "priceCurrency": "rub"
+}

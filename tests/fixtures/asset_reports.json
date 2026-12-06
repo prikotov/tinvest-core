@@ -1,0 +1,140 @@
+{
+    "events": [
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-10-27T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 3,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-10-11T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 3,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-07-28T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 2,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-07-09T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 2,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-04-28T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 1,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-04-09T00:00:00Z",
+            "periodYear": 2027,
+            "periodNum": 1,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-02-25T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 4,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2027-01-19T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 4,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-12-04T00:31:19.819822Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2026-10-28T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 3,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-10-28T00:31:30.935125Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2026-10-09T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 3,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-10-09T00:30:54.287358Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2026-07-29T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 2,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-07-29T00:31:04.891090Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2026-04-29T00:00:00Z",
+            "periodYear": 2026,
+            "periodNum": 1,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-04-29T00:30:23.939623Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2026-02-26T00:00:00Z",
+            "periodYear": 2025,
+            "periodNum": 4,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2026-02-26T00:32:31.569461Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2025-10-28T00:00:00Z",
+            "periodYear": 2025,
+            "periodNum": 3,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2025-10-25T00:30:23.306701Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2025-07-29T00:00:00Z",
+            "periodYear": 2025,
+            "periodNum": 2,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2025-07-29T00:31:23.579357Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2025-04-28T00:00:00Z",
+            "periodYear": 2025,
+            "periodNum": 1,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2025-04-28T00:30:41.418723Z"
+        },
+        {
+            "instrumentId": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+            "reportDate": "2025-02-27T00:00:00Z",
+            "periodYear": 2024,
+            "periodNum": 4,
+            "periodType": "PERIOD_TYPE_QUARTER",
+            "createdAt": "2025-02-27T00:30:37.999748Z"
+        }
+    ]
+}

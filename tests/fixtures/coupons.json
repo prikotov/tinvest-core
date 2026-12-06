@@ -1,0 +1,94 @@
+{
+    "events": [
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2026-06-03T00:00:00Z",
+            "couponNumber": "10",
+            "fixDate": "2026-06-02T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2025-12-03T00:00:00Z",
+            "couponEndDate": "2026-06-03T00:00:00Z",
+            "couponPeriod": 182
+        },
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2026-12-02T00:00:00Z",
+            "couponNumber": "11",
+            "fixDate": "2026-12-01T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2026-06-03T00:00:00Z",
+            "couponEndDate": "2026-12-02T00:00:00Z",
+            "couponPeriod": 182
+        },
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2027-06-02T00:00:00Z",
+            "couponNumber": "12",
+            "fixDate": "2027-06-01T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2026-12-02T00:00:00Z",
+            "couponEndDate": "2027-06-02T00:00:00Z",
+            "couponPeriod": 182
+        },
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2027-12-01T00:00:00Z",
+            "couponNumber": "13",
+            "fixDate": "2027-11-30T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2027-06-02T00:00:00Z",
+            "couponEndDate": "2027-12-01T00:00:00Z",
+            "couponPeriod": 182
+        },
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2028-05-31T00:00:00Z",
+            "couponNumber": "14",
+            "fixDate": "2028-05-30T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2027-12-01T00:00:00Z",
+            "couponEndDate": "2028-05-31T00:00:00Z",
+            "couponPeriod": 182
+        },
+        {
+            "figi": "TCSM214038V6",
+            "couponDate": "2028-11-29T00:00:00Z",
+            "couponNumber": "15",
+            "fixDate": "2028-11-28T00:00:00Z",
+            "payOneBond": {
+                "currency": "rub",
+                "units": "35",
+                "nano": 400000000
+            },
+            "couponType": "COUPON_TYPE_FIX",
+            "couponStartDate": "2028-05-31T00:00:00Z",
+            "couponEndDate": "2028-11-29T00:00:00Z",
+            "couponPeriod": 182
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "instrument": {
+        "figi": "BBG004730N88",
+        "ticker": "SBER",
+        "classCode": "TQBR",
+        "isin": "RU0009029540",
+        "lot": 1,
+        "currency": "rub",
+        "dlong": {
+            "units": "0",
+            "nano": 166600000
+        },
+        "dshort": {
+            "units": "0",
+            "nano": 200000000
+        },
+        "dlongMin": {
+            "units": "0",
+            "nano": 125000000
+        },
+        "dshortMin": {
+            "units": "0",
+            "nano": 142800000
+        },
+        "shortEnabledFlag": true,
+        "name": "Сбербанк",
+        "exchange": "moex_mrng_evng_e_wknd_dlr",
+        "countryOfRisk": "RU",
+        "countryOfRiskName": "Российская Федерация",
+        "instrumentType": "share",
+        "tradingStatus": "SECURITY_TRADING_STATUS_NOT_AVAILABLE_FOR_TRADING",
+        "otcFlag": false,
+        "buyAvailableFlag": true,
+        "sellAvailableFlag": true,
+        "minPriceIncrement": {
+            "units": "0",
+            "nano": 10000000
+        },
+        "apiTradeAvailableFlag": true,
+        "uid": "e6123145-9665-43e0-8413-cd61b8aa9b13",
+        "realExchange": "REAL_EXCHANGE_MOEX",
+        "positionUid": "41eb2102-5333-4713-bf15-72b204c4bf7b",
+        "assetUid": "40d89385-a03a-4659-bf4e-d3ecba011782",
+        "requiredTests": [],
+        "forIisFlag": true,
+        "forQualInvestorFlag": false,
+        "weekendFlag": true,
+        "blockedTcaFlag": false,
+        "instrumentKind": "INSTRUMENT_TYPE_SHARE",
+        "first1minCandleDate": "2018-03-07T18:33:00Z",
+        "first1dayCandleDate": "2000-01-04T07:00:00Z",
+        "brand": {
+            "logoName": "sber3.png",
+            "logoBaseColor": "#309c0b",
+            "textColor": "#ffffff"
+        },
+        "dlongClient": {
+            "units": "0",
+            "nano": 125000000
+        },
+        "dshortClient": {
+            "units": "0",
+            "nano": 142800000
+        }
+    }
+}

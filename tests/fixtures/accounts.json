@@ -1,0 +1,22 @@
+{
+  "accounts": [
+    {
+      "id": "1000000001",
+      "type": "ACCOUNT_TYPE_TINKOFF",
+      "name": "Брокерский счёт",
+      "status": "ACCOUNT_STATUS_OPEN",
+      "openedDate": "2020-02-04T00:00:00Z",
+      "closedDate": "1970-01-01T00:00:00Z",
+      "accessLevel": "ACCOUNT_ACCESS_LEVEL_READ_ONLY"
+    },
+    {
+      "id": "1000000002",
+      "type": "ACCOUNT_TYPE_TINKOFF",
+      "name": "ИИС",
+      "status": "ACCOUNT_STATUS_OPEN",
+      "openedDate": "2021-09-13T00:00:00Z",
+      "closedDate": "1970-01-01T00:00:00Z",
+      "accessLevel": "ACCOUNT_ACCESS_LEVEL_READ_ONLY"
+    }
+  ]
+}

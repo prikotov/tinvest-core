@@ -1,0 +1,256 @@
+{
+  "operations": [
+    {
+      "id": "be947221-aa03-54d8-b638-187e1b29811f",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-24500",
+        "nano": 0
+      },
+      "price": {
+        "currency": "rub",
+        "units": "245",
+        "nano": 0
+      },
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "100",
+      "quantityRest": "0",
+      "figi": "BBG000000001",
+      "instrumentType": "share",
+      "date": "2026-11-03T10:01:00.123456Z",
+      "type": "Покупка",
+      "operationType": "OPERATION_TYPE_BUY",
+      "instrumentUid": "f93c093b-57bb-5262-ac54-c33e8e37f94f",
+      "assetUid": "2ab66438-c0c1-5b33-a942-b57deaf04b6c",
+      "positionUid": "749d0e6a-0ad4-5040-b530-28b38896bd2f",
+      "trades": [
+        {
+          "tradeId": "d78733d5-9a80-5c35-ad47-8a9a56054aed",
+          "dateTime": "2026-11-03T10:01:00.000000Z",
+          "quantity": "100",
+          "price": {
+            "currency": "rub",
+            "units": "245",
+            "nano": 0
+          }
+        }
+      ],
+      "childOperations": []
+    },
+    {
+      "id": "6d9f1cae-7742-57f2-ae4b-cfbbf0404cb8",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-196",
+        "nano": 0
+      },
+      "price": null,
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "0",
+      "quantityRest": "0",
+      "figi": "BBG000000001",
+      "instrumentType": "",
+      "date": "2026-11-03T10:02:00.123456Z",
+      "type": "Комиссия",
+      "operationType": "OPERATION_TYPE_BROKER_FEE",
+      "instrumentUid": "",
+      "assetUid": "2ab66438-c0c1-5b33-a942-b57deaf04b6c",
+      "positionUid": "",
+      "trades": [],
+      "childOperations": []
+    },
+    {
+      "id": "33f4e48d-efbc-5ad9-9b6b-6f7ba4500d60",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "58500",
+        "nano": 0
+      },
+      "price": {
+        "currency": "rub",
+        "units": "5850",
+        "nano": 0
+      },
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "10",
+      "quantityRest": "0",
+      "figi": "BBG000000002",
+      "instrumentType": "share",
+      "date": "2026-11-05T10:03:00.123456Z",
+      "type": "Продажа",
+      "operationType": "OPERATION_TYPE_SELL",
+      "instrumentUid": "aa11911c-fd8f-57b5-8463-cd0870b1fe40",
+      "assetUid": "41a91aad-ce99-5311-9b27-bd829c8b9139",
+      "positionUid": "f77b1509-8a8c-58d0-8ca9-7608a70d2a4e",
+      "trades": [
+        {
+          "tradeId": "895479d6-3da7-5d8d-b080-c59741d11116",
+          "dateTime": "2026-11-05T10:03:00.000000Z",
+          "quantity": "10",
+          "price": {
+            "currency": "rub",
+            "units": "5850",
+            "nano": 0
+          }
+        }
+      ],
+      "childOperations": []
+    },
+    {
+      "id": "190252c8-f037-5af9-9f9c-d1ff072337e3",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-468",
+        "nano": 0
+      },
+      "price": null,
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "0",
+      "quantityRest": "0",
+      "figi": "BBG000000002",
+      "instrumentType": "",
+      "date": "2026-11-05T10:04:00.123456Z",
+      "type": "Комиссия",
+      "operationType": "OPERATION_TYPE_BROKER_FEE",
+      "instrumentUid": "",
+      "assetUid": "41a91aad-ce99-5311-9b27-bd829c8b9139",
+      "positionUid": "",
+      "trades": [],
+      "childOperations": []
+    },
+    {
+      "id": "48def702-c2be-55f8-8c3a-497b1d4da7c1",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "7380",
+        "nano": 0
+      },
+      "price": null,
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "0",
+      "quantityRest": "0",
+      "figi": "BBG000000001",
+      "instrumentType": "share",
+      "date": "2026-11-12T10:05:00.123456Z",
+      "type": "Дивиденд",
+      "operationType": "OPERATION_TYPE_DIVIDEND",
+      "instrumentUid": "f93c093b-57bb-5262-ac54-c33e8e37f94f",
+      "assetUid": "2ab66438-c0c1-5b33-a942-b57deaf04b6c",
+      "positionUid": "749d0e6a-0ad4-5040-b530-28b38896bd2f",
+      "trades": [],
+      "childOperations": []
+    },
+    {
+      "id": "525a7ad5-2eed-5b83-814e-490e78b73ecb",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-959",
+        "nano": 0
+      },
+      "price": null,
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "0",
+      "quantityRest": "0",
+      "figi": "BBG000000001",
+      "instrumentType": "share",
+      "date": "2026-11-12T10:06:00.123456Z",
+      "type": "Налог",
+      "operationType": "OPERATION_TYPE_DIVIDEND_TAX",
+      "instrumentUid": "f93c093b-57bb-5262-ac54-c33e8e37f94f",
+      "assetUid": "2ab66438-c0c1-5b33-a942-b57deaf04b6c",
+      "positionUid": "749d0e6a-0ad4-5040-b530-28b38896bd2f",
+      "trades": [],
+      "childOperations": []
+    },
+    {
+      "id": "2b6b8e25-b37b-5f7e-9edc-00e9e47b2855",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-40550",
+        "nano": 0
+      },
+      "price": {
+        "currency": "rub",
+        "units": "81",
+        "nano": 0
+      },
+      "state": "OPERATION_STATE_PROGRESS",
+      "quantity": "500",
+      "quantityRest": "0",
+      "figi": "BBG000000003",
+      "instrumentType": "share",
+      "date": "2026-11-18T10:07:00.123456Z",
+      "type": "Покупка",
+      "operationType": "OPERATION_TYPE_BUY",
+      "instrumentUid": "c62e8599-147e-537a-ad2b-9b69482b301b",
+      "assetUid": "a8fad8b4-483f-5308-b2eb-9fcd43a7fbd3",
+      "positionUid": "02ba0e96-d5ea-5bfc-a06a-85024d4ec5bb",
+      "trades": [
+        {
+          "tradeId": "2bd24fb4-4f8d-5f48-931d-156e33001921",
+          "dateTime": "2026-11-18T10:07:00.000000Z",
+          "quantity": "500",
+          "price": {
+            "currency": "rub",
+            "units": "81",
+            "nano": 0
+          }
+        }
+      ],
+      "childOperations": []
+    },
+    {
+      "id": "598f5cf0-fe26-53a8-9075-dfe238e8400f",
+      "parentOperationId": null,
+      "currency": "rub",
+      "payment": {
+        "currency": "rub",
+        "units": "-97000",
+        "nano": 0
+      },
+      "price": {
+        "currency": "rub",
+        "units": "970",
+        "nano": 0
+      },
+      "state": "OPERATION_STATE_EXECUTED",
+      "quantity": "100",
+      "quantityRest": "0",
+      "figi": "BBG000000004",
+      "instrumentType": "bond",
+      "date": "2026-11-25T10:08:00.123456Z",
+      "type": "Покупка",
+      "operationType": "OPERATION_TYPE_BUY",
+      "instrumentUid": "02541d40-b92b-549a-abf2-a6446959da12",
+      "assetUid": "7a0b37a8-a20d-536b-8bdd-4baee841e279",
+      "positionUid": "1e5cbbfc-c5df-5ddb-a562-2cf359e92574",
+      "trades": [
+        {
+          "tradeId": "32d9d2fa-6be0-5f55-8102-1aeb97eadba6",
+          "dateTime": "2026-11-25T10:08:00.000000Z",
+          "quantity": "100",
+          "price": {
+            "currency": "rub",
+            "units": "970",
+            "nano": 0
+          }
+        }
+      ],
+      "childOperations": []
+    }
+  ]
+}

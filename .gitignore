@@ -1,0 +1,20 @@
+# Cache & downloads
+data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Конфиг с токеном
+.tinvest-core.config.json
+.env.local
+
+# зависимости и рабочие файлы библиотеки
+/vendor/
+/var/

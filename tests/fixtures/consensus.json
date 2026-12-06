@@ -1,0 +1,78 @@
+{
+    "items": [
+        {
+            "uid": "36d56eac-2acf-499a-a857-3562bfcaad7b",
+            "assetUid": "40d89385-a03a-4659-bf4e-d3ecba011782",
+            "createdAt": "2026-12-03T23:31:23.823417Z",
+            "bestTargetPrice": {
+                "units": "383",
+                "nano": 800000000
+            },
+            "bestTargetLow": {
+                "units": "320",
+                "nano": 0
+            },
+            "bestTargetHigh": {
+                "units": "430",
+                "nano": 0
+            },
+            "totalBuyRecommend": 13,
+            "totalHoldRecommend": 1,
+            "totalSellRecommend": 0,
+            "currency": "rub",
+            "consensus": "RECOMMENDATION_BUY",
+            "prognosisDate": "2026-11-06T00:00:00Z"
+        },
+        {
+            "uid": "001c55fb-c5d8-4e0a-b668-2d3c1390eb7a",
+            "assetUid": "1b6fb35d-f177-4ce6-b6f1-49d4126f8c1d",
+            "createdAt": "2026-12-03T23:31:21.500472Z",
+            "bestTargetPrice": {
+                "units": "4",
+                "nano": 150000000
+            },
+            "bestTargetLow": {
+                "units": "2",
+                "nano": 250000000
+            },
+            "bestTargetHigh": {
+                "units": "8",
+                "nano": 500000000
+            },
+            "totalBuyRecommend": 5,
+            "totalHoldRecommend": 1,
+            "totalSellRecommend": 0,
+            "currency": "usd",
+            "consensus": "RECOMMENDATION_BUY",
+            "prognosisDate": "2026-12-03T00:00:00Z"
+        },
+        {
+            "uid": "001de29c-cce4-4f54-bd5d-d4f344480e41",
+            "assetUid": "79b0d55d-9597-4261-90ab-db609fa301c5",
+            "createdAt": "2026-12-03T23:31:14.488321Z",
+            "bestTargetPrice": {
+                "units": "52",
+                "nano": 100000000
+            },
+            "bestTargetLow": {
+                "units": "35",
+                "nano": 0
+            },
+            "bestTargetHigh": {
+                "units": "100",
+                "nano": 0
+            },
+            "totalBuyRecommend": 9,
+            "totalHoldRecommend": 14,
+            "totalSellRecommend": 0,
+            "currency": "usd",
+            "consensus": "RECOMMENDATION_BUY",
+            "prognosisDate": "2026-12-03T00:00:00Z"
+        }
+    ],
+    "page": {
+        "page": 1,
+        "pageSize": 3,
+        "totalItems": 2350
+    }
+}
