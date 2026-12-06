@@ -3,9 +3,9 @@ name: tinvest-core
 description: "T-Invest API (invest-public-api.tbank.ru, read-only): счета, портфель и позиции, последние цены, свечи OHLCV, стакан, поиск и резолв инструмента (тикер, FIGI, ISIN, UID), дивиденды, купоны и события облигаций, календарь отчётности, фундаментальные показатели, торговый календарь, операции. Применяй, когда нужны данные счёта или рынка T-Банка; котировки Мосбиржи без токена — moex-iss-core."
 package: https://github.com/prikotov/tinvest-core
 license: MIT
-version: 0.3.2
-updated: 2026-12-06 08:30 UTC
-hash: 42793dd1c802689d8ab75dfe5b193e21b14a03c92627cb53b0538066790b86b4
+version: 0.3.3
+updated: 2026-12-06 09:05 UTC
+hash: 856644763f9dba45c63dec41fb6178c40f6d9e26a8526773362ccd8f94953c38
 ---
 
 # T-Invest Core
