@@ -33,6 +33,7 @@
 scripts/                 — check, accounts, portfolio, prices, candles, orderbook, search,
                            events, fundamentals, consensus, schedule, operations
 shared/bootstrap.php     — токен/настройки из проекта; chdir во временный каталог; autoload
+tests/run.php           — раннер + страж чистоты: файлы навыка до и после прогона совпадают
 shared/TinvestClient.php — контейнер библиотеки, вызовы методов чтения, DTO → массивы, CLI
 vendor/prikotov/t-invest-core — HTTP к шлюзу, разбор ответов, InstrumentRanker (площадка тикера)
                            (в hash навыка не входит — skill-creator ≥ 0.1.5)
