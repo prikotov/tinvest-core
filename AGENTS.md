@@ -17,7 +17,12 @@
 - `shared/TinvestClient.php` — доступ к службам библиотеки (только чтение), DTO → JSON, отказы, CLI.
 - `tests/anonymize_fixtures.py` — синтетические счётные фикстуры.
 
-Навык опубликован: `package` в SKILL.md ведёт на `github.com/prikotov/tinvest-core`.
+Навык опубликован: `package` в SKILL.md ведёт на `github.com/prikotov/tinvest-core`
+(репозиторий пересоздан 06.12.2026 с чистой историей).
+
+В каталоге навыка не должно появляться посторонних файлов: `hash.php` из skill-creator
+считает всё подряд, включая `vendor/` и `var/`. Поэтому рабочий каталог библиотеки —
+временный каталог ОС, а hash пересчитывается при том же содержимом `vendor/`, что даёт `composer install`.
 Устанавливается симлинком в `.agents/skills/` проекта-потребителя; зависимости —
 `composer install` в каталоге навыка.
 
@@ -26,9 +31,10 @@
 ```
 scripts/                 — check, accounts, portfolio, prices, candles, orderbook, search,
                            events, fundamentals, consensus, schedule, operations
-shared/bootstrap.php     — токен/настройки из проекта; chdir в каталог навыка; autoload
+shared/bootstrap.php     — токен/настройки из проекта; chdir во временный каталог; autoload
 shared/TinvestClient.php — контейнер библиотеки, вызовы методов чтения, DTO → массивы, CLI
 vendor/prikotov/t-invest-core — HTTP к шлюзу, разбор ответов, InstrumentRanker (площадка тикера)
+                           (vendor и var навыка в hash не должны попадать — см. правило ниже)
 references/api.md        — контракт методов и enum; ловушки API с датами проверки
 tests/                   — scripts/cli.php (отказы), scripts/fixtures.php (сквозные через заглушку),
                            server.php (заглушка шлюза), record_fixtures.php, docs/skill-md.php

@@ -4,7 +4,8 @@
  *
  * Каталог проекта запоминается до смены каталога: настройки (токен) ищутся, идя вверх
  * от него. Библиотека пишет кэш резолвера и лог в var/ текущего каталога — навык
- * переключается в свой каталог, чтобы в проекте ничего не появлялось.
+ * переключается во временный каталог (TINVEST_CORE_WORKDIR), чтобы ничего не появлялось
+ * ни в проекте, ни в каталоге навыка: посторонние файлы меняют hash SKILL.md.
  */
 
 declare(strict_types=1);
@@ -21,9 +22,9 @@ if (!is_file($autoload)) {
 }
 
 $work = getenv('TINVEST_CORE_WORKDIR');
-$work = is_string($work) && $work !== '' ? $work : dirname(__DIR__);
-if (!is_dir($work)) {
-    TinvestClient::fail('TINVEST_CORE_WORKDIR не существует', ['dir' => $work]);
+$work = is_string($work) && $work !== '' ? $work : sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'tinvest-core';
+if (!is_dir($work) && !@mkdir($work, 0775, true) && !is_dir($work)) {
+    TinvestClient::fail('рабочий каталог недоступен', ['dir' => $work, 'hint' => 'задай TINVEST_CORE_WORKDIR']);
 }
 chdir($work);
 
